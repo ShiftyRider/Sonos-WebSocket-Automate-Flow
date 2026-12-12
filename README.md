@@ -23,6 +23,8 @@ Why [websocat](https://github.com/vi/websocat/) Over Full CLI Wrappers
 # SpotifyRecents
 ![flowchart](screenshots/SpotifyRecents.png)
 
+> [Draft] This shows Privileged shell which is unnecessary. See [Prerequisites](PREREQUISITES.md).
+
 # 1. Flow Logic Summary
 
 Goal: If the Sonos speaker isn't currently playing Spotify, play the previous Spotify state. Otherwise, fetch the user's recent Spotify playlists via WebSocket, let them pick one, and play via WebSocket. Note that simplicity and self-containment preferences usually dictate HTTP Request blocks but for these (Section 4, below) blocks, UPnP is insufficient.
